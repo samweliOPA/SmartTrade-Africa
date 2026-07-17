@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Secure Checkout — SmartTrade Africa</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <nav class="navbar" id="navbar"></nav>
+
+  <main class="page">
+    <div class="container" style="max-width:640px;">
+      <h1>Secure Checkout</h1>
+      <div class="steps">
+        <div class="step" id="step-1">1. Review</div>
+        <div class="step" id="step-2">2. Payment</div>
+        <div class="step" id="step-3">3. Verify</div>
+        <div class="step" id="step-4">4. Confirmation</div>
+      </div>
+
+      <div id="checkout-root" class="card"></div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <span>© 2026 SmartTrade Africa Ltd — Trust Management in E-Commerce (Course 428)</span>
+      <span><a href="/privacy.html">Privacy &amp; Trust Center</a></span>
+    </div>
+  </footer>
+
+  <script src="/js/simplewebauthn-browser.min.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/ui.js"></script>
+  <script src="/js/webauthn.js"></script>
+  <script src="/js/checkout.js"></script>
+</body>
+</html>

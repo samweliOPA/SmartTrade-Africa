@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Log In — SmartTrade Africa</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <nav class="navbar" id="navbar"></nav>
+
+  <main class="page">
+    <div class="container auth-shell">
+      <div class="card">
+        <h2 class="mt-0">Welcome back</h2>
+        <p class="muted small">Log in securely to continue shopping.</p>
+
+        <button class="biometric-btn" id="biometric-login-btn" style="display:none;">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a8 8 0 0 0-8 8c0 4 2 6 2 10M12 2a8 8 0 0 1 8 8c0 2-.3 3.5-1 5M12 6a4 4 0 0 0-4 4c0 4 2 6 3 9M12 6a4 4 0 0 1 4 4c0 1.5-.2 2.7-.6 3.8M12 10c0 3 1 5 1.5 7"/></svg>
+          Sign in with Fingerprint / Face ID
+        </button>
+        <div class="divider" id="biometric-divider" style="display:none;">or use your password</div>
+
+        <form id="login-form">
+          <div class="field">
+            <label for="email">Email address</label>
+            <input type="email" id="email" required autocomplete="username" />
+          </div>
+          <div class="field">
+            <label for="password">Password</label>
+            <input type="password" id="password" required autocomplete="current-password" />
+          </div>
+          <div id="form-error" class="field-error" style="display:none;"></div>
+          <button type="submit" class="btn btn-primary btn-block" id="login-submit">Log In Securely</button>
+        </form>
+
+        <p class="small mt-16"><a href="/reset-password.html" class="muted">Forgot your password?</a></p>
+        <p class="small mt-8 muted">New here? <a href="/register.html">Create an account</a></p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <span>© 2026 SmartTrade Africa Ltd — Trust Management in E-Commerce (Course 428)</span>
+      <span><a href="/privacy.html">Privacy &amp; Trust Center</a></span>
+    </div>
+  </footer>
+
+  <script src="/js/simplewebauthn-browser.min.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/ui.js"></script>
+  <script src="/js/webauthn.js"></script>
+  <script src="/js/login.js"></script>
+</body>
+</html>
